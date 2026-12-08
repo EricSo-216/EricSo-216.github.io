@@ -29,7 +29,7 @@ const META = {"salt": "72e87b3ac6fb92c73432ff621800e7f0", "iv": "8136d6f67652d16
 const hex = h => new Uint8Array(h.match(/../g).map(b => parseInt(b, 16)));
 const f = document.getElementById('f'), msg = document.getElementById('msg'), go = document.getElementById('go');
 let payload = null;
-async function getPayload() { if (!payload) { const r = await fetch('payload.enc', { cache: 'no-store' }); if (!r.ok) throw new Error('load'); payload = await r.arrayBuffer(); } return payload; }
+async function getPayload() { if (!payload) { const r = await fetch('payload-b598bae17b.enc'); if (!r.ok) throw new Error('load'); payload = await r.arrayBuffer(); } return payload; }
 f.addEventListener('submit', async e => {
   e.preventDefault(); go.disabled = true; msg.style.color = '#5d6873'; msg.textContent = 'Opening… (large file, please wait)';
   try {
