@@ -25,11 +25,11 @@
 </form></div>
 <iframe id="view" title="3D model" allow="fullscreen"></iframe>
 <script>
-const META = {"salt": "e9a45a0b4a271daa3a6975f533e68182", "iv": "05edfc418392332b23af76ef", "iter": 600000};
+const META = {"salt": "13ccea9926e74402397ebabe730a54f6", "iv": "d1b7acb59ca5dc543465af87", "iter": 600000};
 const hex = h => new Uint8Array(h.match(/../g).map(b => parseInt(b, 16)));
 const f = document.getElementById('f'), msg = document.getElementById('msg'), go = document.getElementById('go');
 let payload = null;
-async function getPayload() { if (!payload) { const r = await fetch('payload-c5830a703d.enc'); if (!r.ok) throw new Error('load'); payload = await r.arrayBuffer(); } return payload; }
+async function getPayload() { if (!payload) { const r = await fetch('payload-aaa14bace8.enc'); if (!r.ok) throw new Error('load'); payload = await r.arrayBuffer(); } return payload; }
 f.addEventListener('submit', async e => {
   e.preventDefault(); go.disabled = true; msg.style.color = '#5d6873'; msg.textContent = 'Opening… (large file, please wait)';
   try {
